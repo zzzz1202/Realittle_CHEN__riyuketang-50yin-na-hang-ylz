@@ -1,0 +1,591 @@
+$schema: Dialog
+
+对话:
+  标题: 对话标题
+
+  人物列表:
+    - 姓名: 若木娘  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/39da4d52/gl2CJJge845oEPch4ymAb.webp.png
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 我  #第二个人物昵称
+      方向: right   #定位该人物为右侧弹出
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+                  #图片可以通过上方工具栏的图片功能上传
+
+  
+  内容:
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        - 欢迎来到「な」行 假名的学习！准备好了吗，我们立刻开始~~ #对话格式
+    #注意各个层级的缩进关系哦！
+    - 发言:
+        谁: 我
+        说:
+        - GOGOGO！
+  
+    - 大纲:
+        标题: 1. 假名「な」
+        等级: 1
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - |
+           今天我们要学的第一个假名就是「な」。
+           我们来看一下它的平片假名的写法和读音吧,这一行的罗马音是以n开头的哦~
+           <img src="https://pic1.zhimg.com/v2-6d376ff6fccc3d604965dfe512994a2c_b.webp"height="200"width="200">
+           <img src="https://pic1.zhimg.com/v2-5d418bf74c525064eb1ac1e654641f3c_b.webp"height="200"width="200">
+            这个假名读作「na」。
+             <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=な&le=jap&type=2" controls/>
+          - 「な」和「ナ」都演变于汉字“奈”哦。
+
+    - 发言:
+        谁: 我 
+        说:
+        - 喔！这个读音让我想起了一个动漫人物——鸣人！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 嚯嚯，鸣人的名字写作「<ruby><rb>ナルト</rb><rt>na ru to</rt></ruby>」，其中就包含了这个假名。<audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ナルト&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我 
+        说:
+        - 原来如此！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 诶！“原来如此”在日语中是「<ruby><rb>なるほど</rb><rt>na ru ho do</rt></ruby>」，也包含了我们刚刚学到的这个假名哦~<audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=なるほど&le=jap&type=2" controls/>
+        
+
+    - 发言:
+        谁: 我 
+        说:
+        - 「<ruby><rb>なるほど</rb><rt>na ru ho do</rt></ruby>」！学到了学到了~
+  
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 那我们顺势来学习一下包含「な」的两个单词吧！
+
+    - 发言:
+        谁: 我 
+        说:
+        - 走起~
+
+
+           
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 第一个是：纳豆！
+          纳豆在日语中读作「<ruby><rb>なっとう</rb><rt>na t to-</rt></ruby>」
+          汉字写作「<ruby><rb>納豆</rb><rt>na t to-</rt></ruby>」。
+          顺带一提，这里罗马音的单独一个“t”是表示促音，就是发音时要停顿一下即可哦
+           <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=納豆&le=jap&type=2" controls/>
+    
+    - 发言:
+        谁: 我 
+        说:
+        - 这汉字长得也太像了吧！
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 哈哈哈是的，这也是我们汉语母语者学习日语的优势之一，很多汉字词非常好记！
+          接下来，第二个词就是「<ruby><rb>なま</rb><rt>na ma</rt></ruby><ruby><rb>ほうそう</rb><rt>ho- so-</rt></ruby>」
+          汉字写作「<ruby><rb>生放送</rb><rt>na ma ho- so-</rt></ruby>」，意思是“直播”。
+          这里的“-”表示发发音哦~
+          <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=生放送&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我 
+        说:
+        - 我记下了！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - |
+           哈哈哈，慢慢来。那么最后我们来学习一下关于「な」的一个语法吧！
+           动词基本形+な，表示禁止做某事。
+           比如：「<ruby><rb>邪魔</rb><rt>jya ma</rt></ruby><ruby><rb>するな</rb><rt>su ru na</rt></ruby>」意思就是“不要妨碍我！”
+           <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=邪魔するな&le=jap&type=2" controls/>
+          - 那若木娘考考你，动词「<ruby><rb>来る</rb><rt>ku ru</rt></ruby>」的意思是“来”，那么「来る な」的意思是什么呢？
+
+    - 发言:
+        谁: 我 
+        说:
+        - 是“别来，不要来”的意思！
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 恭喜你！回答正确！那么这个假名的学习就完成啦！ 
+
+
+
+
+
+
+  
+    - 大纲:
+        标题: 2. 假名「に」
+        等级: 1
+
+
+    - 发言:
+        谁: 若木娘 
+        说:
+        -  那么，让我们学习下一个假名「に」吧～ 
+    - 发言:
+        谁: 我
+        说:
+        - 好耶！
+    - 发言:
+        谁: 若木娘
+        说:
+          - |
+           今天我们要学的第二个假名是「に」。
+           我们来看一下它的平片假名的写法和读音吧
+           <img src="https://pic4.zhimg.com/v2-99e91052a19052e709034f737f29af93_b.webp"height="200"width="200">
+           <img src="https://pic1.zhimg.com/v2-71e10ef1004e1a9b5c65f27ba06907d4_b.webp"height="200"width="200">
+            这个假名读作「na」。
+             <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=な&le=jap&type=2" controls/>
+          - 「な」和「ナ」都演变于汉字“奈”哦。
+
+    - 发言:
+        谁: 若木娘
+        说:
+        - <img src="https://pic4.zhimg.com/v2-99e91052a19052e709034f737f29af93_b.webp"height="200"width="200">
+    - 发言:
+        谁: 我 
+        说:
+        -  有一点像中文的“仁”字呢。
+    - 发言:
+        谁: 若木娘
+        说:
+          - 嗯嗯，没错哦！平假名「に」正是来自于草书的“仁”，不过日语中的“仁”字却是像「<ruby><rb>仁義</rb><rt>jin gi</rt></ruby>」仁义，「<ruby><rb>仁愛</rb><rt>jin ai</rt></ruby>」仁爱这样，实际读音并不一样呢。下面是这两个单词的读音哦~
+          - |
+            ### 仁義
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=仁義&le=jap&type=2" controls/>
+
+          - |
+            ### 仁愛
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=仁愛&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我 
+        说: 
+         - 原来如此！虽然「に」长得像“仁”字，但是实际读音却和“尼”更像呢。
+        
+    - 发言:
+        谁: 若木娘
+        说:
+        - 宾果～☆还记得我们常常说的“哦尼酱”是什么意思吗？
+    - 发言:
+        谁: 我 
+        说:
+        -  这个问题我知道！是“哥哥”的意思！
+    - 发言:
+        谁: 若木娘
+        说:
+          - 没错没错！正是日语写作：「<ruby><rb>おにいちゃん</rb><rt>o ni- tya n </rt></ruby>」的哥哥的意思～除此之外，还有「<ruby><rb>にんじゃ</rb><rt>ni n jya</rt></ruby>」忍者、「<ruby><rb>アニメ</rb><rt>a ni me</rt></ruby>」动漫、「<ruby><rb>アニメーション</rb><rt>a ni me- syo n</rt></ruby>」动画化，这些词汇中都少不了「に」的身影。下面是这四个单词的读音哦~
+          - |
+            ### おにいちゃん
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=おにいちゃん&le=jap&type=2" controls/>
+          - |
+            ### にんじゃ（PS：该词的汉字就写作「<ruby><rb>忍者</rb><rt>ni n jya</rt></ruby>」）
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=にんじゃ&le=jap&type=2" controls/>
+          - |
+            ### アニメ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=アニメ&le=jap&type=2" controls/>
+          - |
+            ### アニメーション
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=アニメーション&le=jap&type=2" controls/>
+    - 发言:
+        谁: 我 
+        说: 
+         - 噢噢，又学到了~
+    - 发言:
+        谁: 若木娘
+        说:
+          - 好啦~最后我们再来学习一个关于「に」的语法吧！那就是用来表示动作发生的时间点的助词，比如说：
+          -
+              <div>
+              <ruby>
+                <rb>朝</rb> <rt>a sa　</rt>
+              </ruby>
+              <ruby>
+                <rb>七</rb> <rt>shi chi</rt>
+              </ruby>
+              <ruby>
+                <rb>時</rb><rt>ji</rt>
+              </ruby>
+              <ruby>
+                <rb>に</rb><rt>ni</rt>
+              </ruby>
+              <ruby>
+                <rb>起きる</rb><rt>o ki ru</rt>
+              </ruby>
+              </div>就是“早上七点起床”的意思～
+              <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=朝七時に起きる&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我
+        说: 
+         - 也就是说，时间词后加「に」再加动词可以表示动作在何时发生的意思吗？
+        
+    - 发言:
+        谁: 若木娘
+        说:
+        - 没错没错！那我来考考你
+        -
+              <div>
+              <ruby>
+                <rb>夜</rb> <rt>yo ru　</rt>
+              </ruby>
+              <ruby>
+                <rb>十一</rb> <rt>jyu- i chi</rt>
+              </ruby>
+              <ruby>
+                <rb>時</rb><rt>ji</rt>
+              </ruby>
+              <ruby>
+                <rb>に</rb><rt>ni</rt>
+              </ruby>
+              <ruby>
+                <rb>寝る</rb><rt>ne ru</rt>
+              </ruby>
+              </div>就是“晚上十一点睡觉”的意思～
+              <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=夜十一時に寝る&le=jap&type=2" controls/>
+    - 发言:
+        谁: 我 
+        说:
+        -  是指“在晚上十一点钟睡觉”的意思吗？
+    - 发言:
+        谁: 若木娘
+        说:
+          - 恭喜你！回答正确！
+    - 发言:
+        谁: 我
+        说: 
+         - 不愧是我！
+
+
+
+
+
+
+    - 大纲:
+        标题: 3. 假名「ぬ」
+        等级: 1
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 哈哈哈那么我们再接再励，来学习下一个假名「ぬ」吧！还是一样，咱们先来看看它的写法和读音~ <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ぬ&le=jp&type=2" controls/>
+
+    - 发言:
+        谁: 若木娘 
+        说: 
+         - <img src="https://pic3.zhimg.com/v2-597a355b8c4e849b12a5c332f2fd6e9a_b.webp"height="200"width="200">
+        
+    - 发言:
+        谁: 我
+        说:
+        - 嗯～听起来很像努力的“努”呢。
+    - 发言:
+        谁: 若木娘
+        说:
+          - 差不多了～平假名「ぬ」来自草书的“奴”，是不是长得也很相似呢？
+    - 发言: 
+        谁: 我 
+        说: 
+         - 噢噢，真的很像！
+    - 发言:
+        谁: 若木娘
+        说:
+        - 不过，日语中的奴隶其实是「<ruby><rb>どれい</rb><rt>do re i</rt></ruby>」哦～我们平时经常说的「犬」（「<ruby><rb>いぬ</rb><rt>i nu</rt></ruby>」）才是狗狗的意思呢。
+    - 发言:
+        谁: 若木娘
+        说:
+          - |
+            ### どれい
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=どれい&le=jap&type=2" controls/>
+          - |
+            ### いぬ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=いぬ&le=jap&type=2" controls/>
+    - 发言:
+        谁: 我 
+        说:
+        -  「<ruby><rb>いぬ</rb><rt>i nu</rt></ruby>」这个词经常能够听到呢，原来是狗狗的意思啊！
+    - 发言:
+        谁: 若木娘
+        说:
+          - 随便一提猫咪是「猫」（「<ruby><rb>ねこ</rb><rt>ne ko</rt></ruby>」）哦～好啦好啦，让我们回到「<ruby><rb>ぬ</rb><rt>nu</rt></ruby>」的学习中来，「<ruby><rb>ぬくい</rb><rt>nu ku i</rt></ruby>」愚蠢、「<ruby><rb>めぬぎ</rb><rt>me nu gi</rt></ruby>」显眼；显著、「<ruby><rb>やぬし</rb><rt>ya nu shi</rt></ruby>」房东，这些都是有关于「<ruby><rb>ぬ</rb><rt>nu</rt></ruby>」的词汇～
+    - 发言:          
+        谁: 若木娘
+        说:
+          - |
+            ### ねこ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ねこ&le=jap&type=2" controls/>
+          - |
+            ### ぬくい
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ぬくい&le=jap&type=2" controls/> 
+          - |
+            ### めぬぎ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=めぬぎ&le=jap&type=2" controls/>
+          - |
+            ### やぬし
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=やぬし&le=jap&type=2" controls/>
+    - 发言:
+        谁: 我
+        说: 
+         - 一下子学到了好多词！
+    - 发言:
+        谁: 若木娘
+        说:
+          - 哈哈哈不用着急一下子记住啦，慢慢消化，多看多用就自然而然学会啦～
+    - 发言: 
+        谁: 我 
+        说: 
+         - 好的！
+    - 发言:
+        谁: 若木娘
+        说:
+        - 那么接下来我们学习一下「<ruby><rb>ぬ</rb><rt>nu</rt></ruby>」相关的语法吧？在语法中存在感并不算高的「<ruby><rb>ぬ</rb><rt>nu</rt></ruby>」一般接在动词连用形后面，表示动词否定形的一种。比如说：「<ruby><rb>食べる</rb><rt>ta be ru</rt></ruby>」是“吃”的意思，那么「<ruby><rb>食べぬ</rb><rt>ta be nu</rt></ruby>」就是“不吃”。
+    - 发言:          
+        谁: 若木娘
+        说:
+          - |
+            ### 食べる
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=食べる&le=jap&type=2" controls/>
+          - |
+            ### 食べぬ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=食べぬ&le=jap&type=2" controls/>         
+    - 发言:
+        谁: 我 
+        说:
+        -  原来如此！那是不是和否定「<ruby><rb>ない</rb><rt>na i</rt></ruby>」的用法很像呢？       
+    - 发言:
+        谁: 若木娘
+        说:
+          - 没错没错！基本上是一样的哦，我来考考你，「<ruby><rb>飲む</rb><rt>no mu</rt></ruby>」是“喝”的意思，那么「<ruby><rb>飲まぬ</rb><rt>no ma nu</rt></ruby>」是什么意思呢？
+    - 发言:          
+        谁: 若木娘
+        说:
+          - |
+            ### 飲む
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=飲む&le=jap&type=2" controls/>
+          - |
+            ### 飲まぬ
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=飲まぬ&le=jap&type=2" controls/>           
+    - 发言:
+        谁: 我
+        说: 
+         - 那当然是“不喝”的意思啦！ 
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 没错！回答正确！
+
+          
+    - 大纲:
+        标题: 4. 假名「ね」
+        等级: 1
+
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        -  哈哈哈那么我们接着来学习下一个假名「ね」吧！还是一样，咱们先来看看它的写法和读音~#对话格式
+         |#<img src="https://pic1.zhimg.com/v2-ec1fa31f2e08ef6799317b502ee3d66c_b.webp"height="200"width="200">
+           <img src="https://pic4.zhimg.com/v2-f9791e727cd60c28e6412eff36c55483_b.webp"height="200"width="200">## <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ね&le=jap&type=2" controls/>
+    - 发言:
+        谁: 我 
+        说:
+        - 喔！「ねこ」的ね！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 嗯嗯，没错哦！就是刚刚提到的猫的平假名里面出现过，但实际上「ね」是由草书的“祢”演变过来的哦。
+    - 发言:
+        谁: 我 
+        说:
+        -  祢？祢豆子！！！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 是的，在热门动漫《鬼灭之刃》中主人公的妹妹祢豆子的读音就是|#「<ruby><rb>祢豆子</rb><rt> ne zu ko</rt></ruby>」## <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ね&le=jap&type=2" controls/>
+
+    - 发言:
+        谁: 我 
+        说:
+        - 「<ruby><rb>なるほど</rb><rt>na ru ho do</rt></ruby>」！学到了学到了~
+  
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 　除此之外！「<ruby><rb>寝る</rb><rt> ne  ru</rt></ruby>」「<ruby><rb>年間</rb><rt> ne  ru</rt></ruby>」「<ruby><rb>眠り</rb><rt> ne mu ri</rt></ruby>」「<ruby><rb>葱</rb><rt> ne gi</rt></ruby>」「<ruby><rb>お姉ちゃん</rb><rt> o ne e cya n</rt></ruby>」「<ruby><rb>ネットワーク</rb><rt> ne ltsu to wa a ku</rt></ruby>」也是比较常见的与「ね」有关的词汇。
+
+
+
+
+
+    - 发言:
+        谁: 我 
+        说:
+        - 一下子学到好多词呀！
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 顺带一提，网络上的NTR实际上原型是日语单词「<ruby><rb>寝取る</rb><rt> ne to ru</rt></ruby>」~
+
+    
+    - 发言:
+        谁: 我 
+        说:
+        - 牛头人原来是这么回事！对了，若木娘，我经常在日本的影视作品中听到，日本人在说完话后的句尾都会有 「ね」的音，这个是什么相关语法吗？
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 哈哈哈是的，「ね」在日语对话中经常会作为句尾的语气词使用！
+          首先，它可以表示感慨，例如「<ruby><rb>あの人は綺麗ですね</rb><rt>a no hito wa kirei de su ne</rt></ruby>」,意思是“那个人好漂亮啊！”
+          然后，也可以调节语气，增添亲切、随意的感觉。例如「<ruby><rb>あなたね、いつもそうなんだ</rb><rt>a na ta ne i tsu mo so na n da</rt></ruby>」，意思是你呀，一直都是这样”。
+
+    - 发言:
+        谁: 我 
+        说:
+        - 原来如此！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          
+          - 那若木娘考考你，动词「<ruby><rb>やる</rb><rt>ya ru</rt></ruby>」的意思是“做”，那么「やりますね」的意思是什么呢？
+
+    - 发言:
+        谁: 我 
+        说:
+        - 是“你挺能干的嘛！”的意思！其中 「ね」有感慨的意思。
+
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 恭喜你！回答正确！那么这个假名的学习就完成啦！ 
+
+    - 大纲:
+        标题: 5. 假名「の」
+        等级: 1
+
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
+        -  接下来，让我们来学习「な」行最后一个假名「の」吧！我们先来看看它的写法和读音~#对话格式
+         |#<img src="https://pic4.zhimg.com/v2-424050a438e3fd54fe27d96916f8bd6f_b.webp"height="200"width="200">
+           <img src="https://pic1.zhimg.com/v2-aa50e8d6f90794d0b9dfb9388669b440_b.webp"height="200"width="200">## <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=の&le=jap&type=2" controls/>
+  
+    #注意各个层级的缩进关系哦！
+    - 发言:
+        谁: 我 
+        说:
+        - 这个！我认识！不就是“的”吗！
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 对，但也不全对。平假名「の」实际上是由“乃”演变过来的，与其说 「の」的用法像“的”，不如说更像文言文中的“乃”的用法。
+             - 但要注意的是，虽然源汉字是乃，但是在日语中
+             「<ruby><rb>乃公</rb><rt>da i ko u</rt></ruby>」
+             「<ruby><rb>乃至</rb><rt>na i shi</rt></ruby>」
+             的“乃”并不发「の」　的音。日本人更喜欢在名字里“乃”发「の」的音。
+    - 发言:
+        谁: 我 
+        说:
+        - 哦！哦！「<ruby><rb>雪ノ下雪乃</rb><rt>yuki no shita kuki no</rt></ruby>」和「<ruby><rb>我妻由乃</rb><rt>ga sashi yu no</rt></ruby>。
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 是的，是的。
+          - 当然除此之外「<ruby><rb>登る</rb><rt>nobo ru</rt></ruby>」「<ruby><rb>飲み物</rb><rt>no mi mono</rt></ruby>」「<ruby><rb>納品</rb><rt>nou hin</rt></ruby>」「<ruby><rb>残る</rb><rt>noko ru</rt></ruby>」「<ruby><rb>ノートパソコン</rb><rt>no o to pasokon ru</rt></ruby>」也是比较常见的关于「の」的词汇。
+    - 发言:
+        谁: 我 
+        说:
+        - 词汇又增加了！但是，若木娘，我还是很想知道关于 「の」的语法
+  
+    - 发言:
+        谁: 若木娘  
+        说:
+        - 当然「の」最常见的用法确实是表示从属关系，例如 「<ruby><rb>君の名前</rb><rt>kimi no na mae</rt></ruby>」（你的名字）。
+
+         -但是也可以将「の」放在句尾作为语气词表示质问，疑问，例如「<ruby><rb>きれいな着物を着て、どこへ行くの。</rb><rt>ki re i na ki mono wo kite do ko he i ku no</rt></ruby>」（穿这么漂亮的和服，要去那里玩呀？）
+          -也可以和「で」一起组成「ので」放在句中表示客观原因。
+    - 发言:
+        谁: 我 
+        说:
+        - 原来如此，难怪说“对，但不全对”。看来光是学点散装日语确实不够呢。
+
+
+    - 问卷:
+        标题: 1:选出平假名「な」的源汉字
+        类型: 单选
+        选项: 
+          - A.武
+          - B.奈
+          - C.那
+        答案: 
+          - B.奈
+
+    - 问卷:
+        标题: 2:选出不含有平假名「ね」的单词
+        类型: 单选
+        选项: 
+          - A.納品
+          - B.年間
+          - C.葱
+        答案: 
+          - A.納品
+
+    - 问卷:
+        标题: 3:选出「に」的读音
+        类型: 单选
+        选项: 
+          - A.ri
+          - B.li
+          - C.ni
+        答案: 
+          - C.ni  易混点:在平假名中「に」和「り」的读音分别是ni和ri,二者的读音非常的相似,要记得分清喔
+
+    - 问卷:
+        标题: 4:涉及动词否定形的是以下哪个假名
+        类型: 单选
+        选项: 
+          - A.ぬ
+          - B.に
+          - C.の
+        答案: 
+          - A.ぬ
+
+    - 问卷:
+        标题: 5:选出含有平假名「の」的单词
+        类型: 单选
+        选项: 
+          - A.猫
+          - B.寝る
+          - C.飲み物
+        答案: 
+          - C.飲み物
+
+    - 发言:
+        谁: 若木娘
+        说:
+          - 恭喜你完成「な」的学习，要好好消化今天学习的内容喔~
