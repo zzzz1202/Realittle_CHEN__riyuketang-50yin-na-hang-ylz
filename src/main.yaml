@@ -406,9 +406,10 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
-        -  哈哈哈那么我们接着来学习下一个假名「ね」吧！还是一样，咱们先来看看它的写法和读音~#对话格式
-         |#<img src="https://pic1.zhimg.com/v2-ec1fa31f2e08ef6799317b502ee3d66c_b.webp"height="200"width="200">
-           <img src="https://pic4.zhimg.com/v2-f9791e727cd60c28e6412eff36c55483_b.webp"height="200"width="200">## <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=ね&le=jap&type=2" controls/>
+        -  哈哈哈那么我们接着来学习下一个假名「ね」吧！还是一样，咱们先来看看它的写法和读音~
+         | <img onclick="ね.play()" src="https://pic1.zhimg.com/v2-ec1fa31f2e08ef6799317b502ee3d66c_b.webp"height="200"width="200">
+           <img src="https://pic4.zhimg.com/v2-f9791e727cd60c28e6412eff36c55483_b.webp"height="200"width="200"> 
+           <audio id="ね" src="https://dict.youdao.com/dictvoice?audio=ね&le=jap&type=2"/>
     - 发言:
         谁: 我 
         说:
