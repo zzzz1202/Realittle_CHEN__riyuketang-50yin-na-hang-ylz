@@ -153,13 +153,13 @@ $schema: Dialog
         谁: 若木娘
         说:
           - |
-           今天我们要学的第二个假名是「に」。
-           我们来看一下它的平片假名的写法和读音吧
-           <img src="https://pic4.zhimg.com/v2-99e91052a19052e709034f737f29af93_b.webp"height="200"width="200">
-           <img src="https://pic1.zhimg.com/v2-71e10ef1004e1a9b5c65f27ba06907d4_b.webp"height="200"width="200">
-            这个假名读作「na」。
-             <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=な&le=jap&type=2" controls/>
-          - 「な」和「ナ」都演变于汉字“奈”哦。
+           今天我们要学的第二个假名是「に」，这个假名读作「ni」。
+           - （点击动图即可发音噢👇）
+           <img onclick="に.play()" src="https://pic4.zhimg.com/v2-99e91052a19052e709034f737f29af93_b.webp"height="200"width="200">
+           <img onclick="に.play()" src="https://pic1.zhimg.com/v2-71e10ef1004e1a9b5c65f27ba06907d4_b.webp"height="200"width="200">
+            
+             <audio id="に" src="https://dict.youdao.com/dictvoice?audio=な&le=jap&type=2" controls/>
+
 
     - 发言:
         谁: 若木娘
@@ -408,7 +408,7 @@ $schema: Dialog
         说:
         -  哈哈哈那么我们接着来学习下一个假名「ね」吧！还是一样，咱们先来看看它的写法和读音~
          | <img onclick="ね.play()" src="https://pic1.zhimg.com/v2-ec1fa31f2e08ef6799317b502ee3d66c_b.webp"height="200"width="200">
-           <img src="https://pic4.zhimg.com/v2-f9791e727cd60c28e6412eff36c55483_b.webp"height="200"width="200"> 
+           <img onclick="ね.play()" src="https://pic4.zhimg.com/v2-f9791e727cd60c28e6412eff36c55483_b.webp"height="200"width="200"> 
            <audio id="ね" src="https://dict.youdao.com/dictvoice?audio=ね&le=jap&type=2"/>
     - 发言:
         谁: 我 
@@ -494,9 +494,10 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
-        -  接下来，让我们来学习「な」行最后一个假名「の」吧！我们先来看看它的写法和读音~#对话格式
-         |#<img src="https://pic4.zhimg.com/v2-424050a438e3fd54fe27d96916f8bd6f_b.webp"height="200"width="200">
-           <img src="https://pic1.zhimg.com/v2-aa50e8d6f90794d0b9dfb9388669b440_b.webp"height="200"width="200">## <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=の&le=jap&type=2" controls/>
+        -  接下来，让我们来学习「な」行最后一个假名「の」吧！我们先来看看它的写法和读音~
+           <img onclick="の.play()" src="https://pic4.zhimg.com/v2-424050a438e3fd54fe27d96916f8bd6f_b.webp"height="200"width="200">
+           <img onclick="の.play()" src="https://pic1.zhimg.com/v2-aa50e8d6f90794d0b9dfb9388669b440_b.webp"height="200"width="200"> 
+           <audio id="の" src="https://dict.youdao.com/dictvoice?audio=の&le=jap&type=2" controls/>
   
     #注意各个层级的缩进关系哦！
     - 发言:
