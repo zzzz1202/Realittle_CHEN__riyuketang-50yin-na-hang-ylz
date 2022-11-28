@@ -33,14 +33,15 @@ $schema: Dialog
         谁: 若木娘
         说:
           - |
-           今天我们要学的第一个假名就是「な」。
+           今天我们要学的第一个假名就是「な」，读作「na」。
            我们来看一下它的平片假名的写法和读音吧,这一行的罗马音是以n开头的哦~
+           - （点击下方图片可以发音噢）
            <audio id="な" src="https://dict.youdao.com/dictvoice?audio=な&le=jp"/>
 
            <img onclick="な.play()" src="https://pic1.zhimg.com/v2-6d376ff6fccc3d604965dfe512994a2c_b.webp" height="200"width="200">
-           <img src="https://pic1.zhimg.com/v2-5d418bf74c525064eb1ac1e654641f3c_b.webp"height="200"width="200">
-            这个假名读作「na」。
-             <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=な&le=jap&type=2" controls/>
+           <img onclick="な.play()" src="https://pic1.zhimg.com/v2-5d418bf74c525064eb1ac1e654641f3c_b.webp"height="200"width="200">
+
+
           - 「な」和「ナ」都演变于汉字“奈”哦。
 
     - 发言:
