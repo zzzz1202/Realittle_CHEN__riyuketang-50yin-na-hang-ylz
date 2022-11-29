@@ -23,7 +23,7 @@ $schema: Dialog
     - 发言:
         谁: 我
         说:
-        - GOGOGO！
+        - GOGOGO!
   
     - 大纲:
         标题: 1. 假名「な」
